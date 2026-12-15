@@ -139,6 +139,12 @@ Haruna
 		window_title:
 			^Haruna|(.+) - Haruna
 
+Kaffeine
+	executables:
+		kaffeine
+	strategies:
+		open_files
+
 Kantaris
 	windows:
 		^WindowsForms10\.Window\.20008\.app\..+
@@ -341,6 +347,12 @@ PotPlayer
 		open_files
 		window_title:
 			^PotPlayer|(.+) - PotPlayer
+
+QMPlay2
+	executables:
+		QMPlay2
+	strategies:
+		open_files
 
 Showtime
 	executables:
